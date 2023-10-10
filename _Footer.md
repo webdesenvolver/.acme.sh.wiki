@@ -1,1 +1,1 @@
-© 2022 livemcohas.com
+© 2023 desenvolvedor.org
