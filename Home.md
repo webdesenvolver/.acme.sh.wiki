@@ -36,7 +36,7 @@ Segunda forma de instalar
 #### NO CMD LOGADO NO SSH DO SITE:
 1 = cd; cd www
 
-2 = git clone https://github.com/aldejan/AutoSSLnotify.git
+2 = git clone https://github.com/desenvolvedor-org/AutoSSLnotify.git
 
 #### NO GERENCIADOR DE ARQUIVOS DO CPAINEL:
 3 = edite o arquivo www/AutoSSLnotify/notify.php, coloque seu email(ou varios emails) e o dominio sem www.
@@ -64,7 +64,7 @@ Segunda forma de instalar
      -w /home/xxxxxxxx/public_html
      
  #### *** instalar o backup acme por esse repositorio: *** 
- git clone https://github.com/aldejan/AutoSSL.git
+ git clone https://github.com/desenvolvedor-org/AutoSSL.git
  
  cd AutoSSL
  
@@ -73,7 +73,7 @@ Segunda forma de instalar
  obs: coloque todos os arquivos em permissao 755
  
  #### *** instalar o backup acme por esse repositorio: *** 
- git clone https://github.com/aldejan/acme.sh.git
+ git clone https://github.com/desenvolvedor-org/acme.sh.git
  
  cd acme.sh
  
