@@ -2,7 +2,7 @@ Welcome to the AutoSSL wiki!
 
 Segunda forma de instalar
 
-## Instalando o primeiro SSL
+## Instalando primeiro SSL
 #### NO CMD WINDOWS:
 
 1 = abra o cmd em modo administrador
